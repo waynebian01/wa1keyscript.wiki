@@ -26,7 +26,7 @@ Wa1Key使用方法请参考 [Wa1Key项目](https://github.com/wa1key/wa1key)。
 <img width="1019" height="641" alt="win5" src="https://github.com/user-attachments/assets/cc068e86-0570-43d4-b070-9b83247f02e3" />
 
 7. 在游戏里输入`/wa`打开WeakAura插件, 在插件顶部找到并点击`导入`
-<img width="929" height="721" alt="wawin1" src="https://github.com/user-attachments/assets/ebd7e89a-d755-4935-97ef-ded98f0f2824" />
+<img width="779" height="632" alt="wawin1" src="https://github.com/user-attachments/assets/eda867ad-544e-45ef-96ea-ec5c7f73feb8" />
 
 8. 在导入里粘贴刚刚复制的字符串,然后点击`导入`
 <img width="684" height="612" alt="wawin3" src="https://github.com/user-attachments/assets/74fef8b5-cac7-4bd0-8d0a-33d305af399b" />
