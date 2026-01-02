@@ -6,7 +6,7 @@ Skippy是在WeakAura插件里写的"光环", 给玩家提供治疗建议并显�
 Wa1Key使用方法请参考 [Wa1Key项目](https://github.com/wa1key/wa1key)。
 
 ## 安装
-1. Skippy先在[下载页面](https://github.com/waynebian01/wa1keyscript/releases/tag/%E6%A8%A1%E5%9D%97)下载模块 `Skippy.wa1key`。将Skippy.wa1key移动到 `\module` 文件夹中。
+1. Skippy先在[下载页面](https://github.com/waynebian01/wa1keyscript/releases)下载模块 `Skippy.wa1key`。将Skippy.wa1key移动到 `\module` 文件夹中。
 
 2. 打开游戏, 选择角色并进入游戏,角色可用操控
     * 确保安装了WeakAura插件
