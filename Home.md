@@ -34,7 +34,7 @@ Wa1Key使用方法请参考 [Wa1Key项目](https://github.com/wa1key/wa1key)。
 9. 导入后可以在游戏界面里看到一个图标(如图)
 <img width="61" height="61" alt="wa1" src="https://github.com/user-attachments/assets/1860b7fa-5870-409c-9f04-f2a27607aede" />
 
-10. 在游戏里输入`/rl`
+10. 在游戏里输入`/reload`
 
 11. 重载界面后,Wa1key的面板左上角显示为`准备就绪`
 <img width="401" height="212" alt="key1" src="https://github.com/user-attachments/assets/c8c1b030-4230-4d88-b81a-22dfb09dd3d5" />
